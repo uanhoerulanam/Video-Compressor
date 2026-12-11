@@ -1,6 +1,6 @@
 {
   "is_active": false,
-  "is_forced": false,
+  "is_forced": true,
   "url": "https://ankraixmotionlink.vercel.app",
   "ui": {
     "title_text": "Update Tersedia",
